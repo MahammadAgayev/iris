@@ -13,7 +13,7 @@ import (
 )
 
 const (
-	pageSize           = 32 * 1024 // 32KB
+	pageSize           = 8 * 1024 // 8KB
 	recordHeaderSize   = 7
 	DefaultSegmentSize = 1 * 1024 * 1024 * 1024
 )
